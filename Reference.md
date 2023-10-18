@@ -25,9 +25,13 @@ The configure file is inst/config.yaml which is loaded as default. Default thres
 
 ## User Defined
 
-config.yaml can be modified.
+config.yaml can be modified. Using ```create_config``` to create the template of config yaml file, then use ```load_config``` to load the new config file which over-writes those variables.
 
+```
+create_config("/path/of/directory")
 
+load_config("/path/of/config/file")
+```
 
 # Global Variables
 
