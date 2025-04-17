@@ -23,6 +23,21 @@ The configure file is inst/config.yaml which is loaded as default. Default thres
 | expqc_lfc_min | LFC change range for plotting >= x | -6 |
 | expqc_lfc_max | LFC change range for plotting <= x | 2 |
 
+
+## Thresholds updates
+
+**Gini Coefficient:**
+Column removed.
+
+**Mapping Reads:**
+Replaced tick/cross indicators with percentage values for better clarity.
+
+**Library Reads (Screen QC only):**
+Thershold is changed to be
+- Pass if ≥ 40% :white_check_mark:  
+- Flag if 30–40% :white_check_mark: :exclamation:
+- Fail if < 30% :x: 
+
 ## User Defined
 
 config.yaml can be modified. Using ```create_config``` to create the template of config yaml file, then use ```load_config``` to load the new config file which over-writes those variables.
