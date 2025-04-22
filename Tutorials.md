@@ -1,4 +1,4 @@
-# Import Files XYZ
+# Import Files
 
 All the files should be in the same directory including library dependent counts, library independent counts, valiant meta csv, vep annotation and the sample sheet.
 
