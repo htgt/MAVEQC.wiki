@@ -24,7 +24,7 @@ The configure file is inst/config.yaml which is loaded as default. Default thres
 | expqc_lfc_max | LFC change range for plotting <= x | 2 |
 
 
-## Thresholds updates
+## Thresholds Updates
 
 **Gini Coefficient:**
 Column removed.
